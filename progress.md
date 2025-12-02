@@ -12,3 +12,4 @@
 ## Module 2: Vector Search
 
 * 2.1 Getting Started with Vector Search and Qdrant
+* 2.2 Embedding Text Data

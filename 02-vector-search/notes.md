@@ -27,7 +27,7 @@ docker run -p 6333:6333 -p 6334:6334 \
 
 Web UI available at: [http://localhost:6333/dashboard](http://localhost:6333/dashboard)
 
-It allows to study data and semantic similarity vissualy. 
+It allows to study data and semantic similarity vissualy.
 
 ### Qdrant client
 
@@ -38,4 +38,4 @@ Installation:
 ```
 
 * `qdrant-client` package - official Python Qdrant client.
-* `fastembed` package - an optimized embedding (data vectorization) solution designed specifically for Qdrant.
+* [`fastembed`](https://github.com/qdrant/fastembed) package - an optimized embedding (data vectorization) solution designed specifically for Qdrant.
