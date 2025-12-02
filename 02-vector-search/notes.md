@@ -10,8 +10,32 @@ Run in Docker:
 
 ```bash
 docker pull qdrant/qdrant
+```
 
+```bash
 docker run -p 6333:6333 -p 6334:6334 \
    -v "$(pwd)/qdrant_storage:/qdrant/storage:z" \
    qdrant/qdrant
 ```
+
+* 6333 – REST API port
+* 6334 – gRPC API port
+
+`docker run` command mounts local storage to keep data persistent: [`qdrant_storage`](./qdrant_storage/)
+
+### Qdrant Dashboard
+
+Web UI available at: [http://localhost:6333/dashboard](http://localhost:6333/dashboard)
+
+It allows to study data and semantic similarity vissualy. 
+
+### Qdrant client
+
+Installation:
+
+```bash
+   pip install -q "qdrant-client[fastembed]>=1.14.2"
+```
+
+* `qdrant-client` package - official Python Qdrant client.
+* `fastembed` package - an optimized embedding (data vectorization) solution designed specifically for Qdrant.
