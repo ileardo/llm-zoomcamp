@@ -9,7 +9,7 @@ Code: [01-agentic-rag/](01-agentic-rag)
 ### Part 1: RAG
 
 * [x] 1.1  Introduction
-* [ ] 1.2  Environment Setup
+* [X] 1.2  Environment Setup
 * [ ] 1.3  What is RAG
 * [ ] 1.4  The Course FAQ Dataset
 * [ ] 1.5  Search
