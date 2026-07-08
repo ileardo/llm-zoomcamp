@@ -10,13 +10,13 @@ Code: [01-agentic-rag/](01-agentic-rag)
 
 * [x] 1.1  Introduction
 * [X] 1.2  Environment Setup
-* [ ] 1.3  What is RAG
-* [ ] 1.4  The Course FAQ Dataset
-* [ ] 1.5  Search
-* [ ] 1.6  Building a Prompt
-* [ ] 1.7  RAG Pipeline
-* [ ] 1.8  RAG Helper
-* [ ] 1.9  Data Ingestion
+* [x] 1.3  What is RAG
+* [x] 1.4  The Course FAQ Dataset
+* [x] 1.5  Search
+* [x] 1.6  Building a Prompt
+* [x] 1.7  RAG Pipeline
+* [x] 1.8  RAG Helper
+* [x] 1.9  Data Ingestion
 * [ ] 1.10 Wrap-up
 
 ### Part 2: Agents

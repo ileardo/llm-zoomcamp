@@ -1,5 +1,23 @@
 # Cheatsheet
 
+## UV
+
+- `uv init` - init project
+- `uv add lib_1 lib_2` - install libraries
+- `uv run jupyter lab` - run Jupyter
+
+### Auto-loading .env with dirtoenv
+
+Instaed of calling `load_dotenv()` in every notebook, 
+[dirdotenv](https://github.com/alexeygrigorev/dirdotenv) loads `.env` files automatically when `cd` into a directory:
+
+```bash
+uv tool install dirdotenv
+echo 'eval "$(dirdotenv hook bash)"' >> ~/.bashrc
+```
+
+Restart terminal and the variables from `.env` are loaded automatically. 
+
 ## Docker
 
 ### Images
