@@ -17,7 +17,7 @@ Code: [01-agentic-rag/](01-agentic-rag)
 * [x] 1.7  RAG Pipeline
 * [x] 1.8  RAG Helper
 * [x] 1.9  Data Ingestion
-* [ ] 1.10 Wrap-up
+* [x] 1.10 Wrap-up
 
 ### Part 2: Agents
 
