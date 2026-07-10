@@ -21,10 +21,10 @@ Code: [01-agentic-rag/](01-agentic-rag)
 
 ### Part 2: Agents
 
-* [ ] 1.11 Agents
-* [ ] 1.12 RAG Revision
-* [ ] 1.13 Function Calling
-* [ ] 1.14 Agentic Loop
+* [x] 1.11 Agents
+* [x] 1.12 RAG Revision
+* [x] 1.13 Function Calling
+* [x] 1.14 Agentic Loop
 * [ ] 1.15 ToyAIKit
 * [ ] 1.16 Other Framework
 
