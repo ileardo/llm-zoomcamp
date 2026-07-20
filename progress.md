@@ -25,8 +25,8 @@ Code: [01-agentic-rag/](01-agentic-rag)
 * [x] 1.12 RAG Revision
 * [x] 1.13 Function Calling
 * [x] 1.14 Agentic Loop
-* [ ] 1.15 ToyAIKit
-* [ ] 1.16 Other Framework
+* [x] 1.15 ToyAIKit
+* [ ] 1.16 Other Frameworks
 
 ### Homework
 
