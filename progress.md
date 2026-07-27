@@ -28,12 +28,31 @@ Code: [01-agentic-rag/](01-agentic-rag)
 * [x] 1.15 ToyAIKit
 * [x] 1.16 Other Frameworks
 
-### Homework
+### M1 - Extra
 
-* [ ] Homework 1: Agentic RAG
+* [Build a Serach Engine](https://github.com/ileardo/rag-search-engine)
 
-### Extra
+---
 
-* [x] [Build a Serach Engine](https://github.com/ileardo/rag-search-engine)
+## Module 2: Vector Search
+
+Code: [02-vector-seach/](02-vector-search)
+
+### Lessons
+
+* [ ] 2.1  Introduction
+* [ ] 2.2  Embeddings pt. 1
+* [ ] 2.3  Embeddings pt. 2
+* [ ] 2.4  Vector Search
+* [ ] 2.5  Vector Search with minsearch
+* [ ] 2.6  RAG with Vector Search
+* [ ] 2.7  Vector Search with sqlitesearch
+* [ ] 2.8  Vector Search with PGVector
+* [ ] 2.9  ONNX Embedder
+* [ ] 2.10 Next Steps
+
+### M2 - Extra
+
+* [Vector Databases: Embeddings, Semantic Search, and Hybrid Retrieval](https://www.youtube.com/watch?v=BC3NsRUNEIg)
 
 ---
