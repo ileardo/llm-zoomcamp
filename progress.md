@@ -40,7 +40,7 @@ Code: [02-vector-seach/](02-vector-search)
 
 ### Lessons
 
-* [ ] 2.1  Introduction
+* [x] 2.1  What is Vector Search
 * [ ] 2.2  Embeddings pt. 1
 * [ ] 2.3  Embeddings pt. 2
 * [ ] 2.4  Vector Search
