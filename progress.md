@@ -41,10 +41,10 @@ Code: [02-vector-seach/](02-vector-search)
 ### Lessons
 
 * [x] 2.1  What is Vector Search
-* [ ] 2.2  Embeddings pt. 1
-* [ ] 2.3  Embeddings pt. 2
-* [ ] 2.4  Vector Search
-* [ ] 2.5  Vector Search with minsearch
+* [x] 2.2  Embeddings pt. 1
+* [x] 2.3  Embeddings pt. 2
+* [x] 2.4  Vector Search
+* [x] 2.5  Vector Search with minsearch
 * [ ] 2.6  RAG with Vector Search
 * [ ] 2.7  Vector Search with sqlitesearch
 * [ ] 2.8  Vector Search with PGVector
